@@ -19,7 +19,7 @@ WHERE RDB$RELATION_NAME = 'TABELA'
 ALTER TABLE TABELA ALTER CAMPO TYPE VARCHAR(25000);
 
 ```
-[Tabelas de Sistemas Firebird](https://firebirdsql.org/file/documentation/reference_manuals/fblangref25-en/html/fblangref-appx04-fields.html)
+* [Tabelas de Sistemas Firebird](https://firebirdsql.org/file/documentation/reference_manuals/fblangref25-en/html/fblangref-appx04-fields.html)
 
 
 * [Ajuda do GitHub](https://help.github.com/pt)
