@@ -23,5 +23,4 @@ ALTER TABLE TABELA ALTER CAMPO TYPE VARCHAR(25000);
 
 
 * [Ajuda do GitHub](https://help.github.com/pt)
-* [Ajuda do GitHub](https://help.github.com/pt)
 
