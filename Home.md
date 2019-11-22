@@ -24,3 +24,13 @@ ALTER TABLE TABELA ALTER CAMPO TYPE VARCHAR(25000);
 
 * [Ajuda do GitHub](https://help.github.com/pt)
 
+* Converter data Nota Fiscal Eletrônica para o formato do banco Oracle
+
+```
+WITH TESTE AS (
+SELECT '2019-10-06T13:40:46-03:00' DATA_HORA FROM DUAL UNION
+SELECT '2019-10-20T15:23:42-02:00' FROM DUAL
+) 
+SELECT cast(to_timestamp_tz(DATA_HORA,'YYYY-MM-DD"T"HH24:MI:SS.FFTZH:TZM') as timestamp WITH LOCAL TIME ZONE) DATA_HORA FROM TESTE
+
+```
